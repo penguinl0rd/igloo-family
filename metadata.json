@@ -1,0 +1,7 @@
+{
+  "name": "Igloo",
+  "description": "A cozy, pixel-art family connection app with tracking, reporting, and smart automation to keep your loved ones close.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
